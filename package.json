@@ -1,0 +1,17 @@
+{
+  "name": "shadowborn",
+  "version": "0.1.0",
+  "description": "PROJECT: SHADOWBORN - Cinematic 3D Ninja Action-Adventure",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --port 4173"
+  },
+  "dependencies": {
+    "three": "^0.183.2"
+  },
+  "devDependencies": {
+    "vite": "^8.0.0"
+  }
+}
